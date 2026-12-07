@@ -1,0 +1,6 @@
+{
+  "name": "NextGen Engineering and AI",
+  "description": "Interactive 3D CAD experience featuring a futuristic mechanical turbine and AI neural core assembly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

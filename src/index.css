@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #0B111A;
+    font-family: var(--font-sans);
+    overscroll-behavior: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Minimal dark glass HUD surface without backdrop-filter (keeps WebGL 60fps across GPU & software renderers) */
+.cad-glass-surface {
+  background: linear-gradient(
+    180deg,
+    rgba(19, 30, 46, 0.88) 0%,
+    rgba(11, 17, 26, 0.92) 100%
+  );
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 12px 32px -8px rgba(0, 0, 0, 0.65);
+}
+
+.cad-callout-surface {
+  background: linear-gradient(
+    180deg,
+    rgba(15, 24, 38, 0.9) 0%,
+    rgba(9, 14, 22, 0.94) 100%
+  );
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  box-shadow:
+    inset 0 1px 0 rgba(125, 211, 252, 0.16),
+    0 8px 24px -6px rgba(0, 0, 0, 0.72);
+}
+
+.cad-callout-amber {
+  background: linear-gradient(
+    180deg,
+    rgba(22, 22, 28, 0.9) 0%,
+    rgba(11, 14, 22, 0.94) 100%
+  );
+  border: 1px solid rgba(245, 158, 11, 0.38);
+  box-shadow:
+    inset 0 1px 0 rgba(251, 191, 36, 0.16),
+    0 8px 24px -6px rgba(0, 0, 0, 0.72);
+}
